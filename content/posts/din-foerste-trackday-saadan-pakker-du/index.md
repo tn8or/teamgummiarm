@@ -30,9 +30,9 @@ Læs kun så langt, som det passer dig. Kører du kun for dagen, kan du stoppe e
 
 Det afhænger af, hvad du skal til.
 
-Er det et instruktørledet kørekursus, er du forsikret, men cyklen skal være indregistreret. Du skal ikke have forsikringspapirer med: i Danmark betyder nummerpladen, at forsikringen er i orden.
+Er det et instruktørledet kørekursus, er du som regel forsikret, men cyklen skal være indregistreret. Det varierer fra selskab til selskab, så spørg dit eget, før du tager afsted. Du skal ikke have forsikringspapirer med: i Danmark betyder nummerpladen, at forsikringen er i orden.
 
-Er det en trackday på en banecykel, er der ingen forsikring overhovedet. Tjek selv, at din ulykkesforsikring dækker kørsel på bane. Det er typisk et tilvalg. Og du skriver altid under på en ansvarsfraskrivelse: falder du af, er det din egen skyld.
+Er det en trackday på en banecykel, skal du regne med, at der ingen forsikring er. Tjek selv, at din ulykkesforsikring dækker kørsel på bane. Det er typisk et tilvalg. Og du skriver altid under på en ansvarsfraskrivelse: falder du af, er det din egen skyld.
 
 ## 2. Cyklen og værktøjet
 
